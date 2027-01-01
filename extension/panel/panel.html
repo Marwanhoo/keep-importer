@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Keep Importer</title>
+    <link rel="stylesheet" href="panel.css" />
+  </head>
+  <body>
+    <!-- Icons: Material Icons (Apache License 2.0) -->
+    <svg xmlns="http://www.w3.org/2000/svg" hidden>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 15.01l1.41 1.41L11 14.84V19h2v-4.16l1.59 1.59L16 15.01 12.01 11 8 15.01z" /></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V8h16v10z" /></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" /></symbol>
+      <symbol id="i-stop" viewBox="0 0 24 24"><path d="M6 6h12v12H6z" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" /></symbol>
+      <symbol id="i-error" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" /></symbol>
+      <symbol id="i-warning" viewBox="0 0 24 24"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z" /></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" /></symbol>
+      <symbol id="i-open" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" /></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" /></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" /></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z" /></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z" /></symbol>
+      <symbol id="i-account" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z" /></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z" /></symbol>
+      <symbol id="i-done" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" /></symbol>
+    </svg>
+
+    <header class="app-bar">
+      <img class="app-bar__logo" src="../icons/icon-48.png" alt="" width="28" height="28" />
+      <h1 class="app-bar__title" data-i18n="extName">Keep Importer</h1>
+    </header>
+
+    <main class="content" id="main">
+      <!-- Where the notes go -->
+      <section class="card" id="keep-card" aria-labelledby="keep-heading">
+        <h2 class="card__title" id="keep-heading" data-i18n="destinationTitle">Destination</h2>
+        <div class="status" id="keep-status" data-state="searching" aria-live="polite">
+          <span class="status__icon" aria-hidden="true">
+            <svg class="icon status__glyph status__glyph--ok"><use href="#i-check" /></svg>
+            <svg class="icon status__glyph status__glyph--problem"><use href="#i-info" /></svg>
+            <span class="spinner status__glyph status__glyph--busy"></span>
+          </span>
+          <div class="status__text">
+            <div class="status__headline" id="keep-headline"></div>
+            <div class="status__supporting" id="keep-supporting"></div>
+          </div>
+        </div>
+        <div class="card__actions" id="keep-actions">
+          <button class="btn btn--tonal" id="keep-open" type="button" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-open" /></svg><span data-i18n="keepOpen">Open Google Keep</span>
+          </button>
+          <button class="btn btn--text" id="keep-retry" type="button" hidden data-i18n="keepRetry">Check again</button>
+          <button class="btn btn--text" id="keep-diagnostics" type="button" hidden data-i18n="copyDiagnostics">Copy diagnostics</button>
+        </div>
+      </section>
+
+      <!-- What to import -->
+      <section class="card" id="source-card" aria-labelledby="source-heading">
+        <h2 class="card__title" id="source-heading" data-i18n="sourceTitle">Your notes</h2>
+
+        <div id="source-empty">
+          <div class="dropzone" id="dropzone">
+            <svg class="icon dropzone__icon" aria-hidden="true"><use href="#i-upload" /></svg>
+            <p class="dropzone__headline" data-i18n="dropHeadline">Drop your export here</p>
+            <p class="dropzone__supporting" data-i18n="dropSupporting">A Google Takeout .zip, a folder, or note files</p>
+            <div class="dropzone__actions">
+              <button class="btn btn--tonal" id="pick-files" type="button" data-i18n="pickFiles">Choose files</button>
+              <button class="btn btn--tonal" id="pick-folder" type="button" data-i18n="pickFolder">Choose folder</button>
+            </div>
+          </div>
+          <p class="hint" data-i18n="formatsHint">Google Takeout (Keep) · Markdown · Text · CSV · JSON</p>
+        </div>
+
+        <div id="source-reading" hidden>
+          <div class="progress progress--indeterminate" id="reading-progress" role="progressbar" aria-labelledby="reading-text"><div class="progress__bar"></div></div>
+          <p class="reading__text" id="reading-text" aria-live="polite"></p>
+        </div>
+
+        <div id="source-ready" hidden>
+          <div class="summary">
+            <span class="summary__count" id="notes-count">0</span>
+            <span class="summary__label" data-i18n="notesFound">Notes found</span>
+          </div>
+          <ul class="facts" id="facts"></ul>
+          <div class="notice notice--warning" id="skipped-notice" hidden>
+            <svg class="icon notice__icon" aria-hidden="true"><use href="#i-warning" /></svg>
+            <div class="notice__body">
+              <div class="notice__row">
+                <span id="skipped-text"></span>
+                <button class="btn btn--text btn--compact" id="skipped-toggle" type="button" aria-expanded="false" aria-controls="skipped-list" data-i18n="show">Show</button>
+              </div>
+              <ul class="issue-list" id="skipped-list" hidden></ul>
+            </div>
+          </div>
+          <div class="card__actions">
+            <button class="btn btn--text" id="source-change" type="button" data-i18n="sourceChange">Choose something else</button>
+          </div>
+        </div>
+
+        <div class="notice notice--error" id="source-error" hidden role="alert">
+          <svg class="icon notice__icon" aria-hidden="true"><use href="#i-error" /></svg>
+          <div class="notice__body">
+            <div id="source-error-text"></div>
+            <ul class="issue-list" id="source-error-list"></ul>
+          </div>
+        </div>
+
+        <input type="file" id="file-input" multiple hidden />
+        <input type="file" id="folder-input" webkitdirectory hidden />
+      </section>
+
+      <!-- How to import -->
+      <details class="card expander" id="options-card">
+        <summary class="expander__summary">
+          <h2 class="card__title" data-i18n="optionsTitle">Options</h2>
+          <svg class="icon expander__chevron" aria-hidden="true"><use href="#i-expand" /></svg>
+        </summary>
+        <div class="expander__body">
+          <div class="option-list" id="option-list">
+            <label class="option"><span class="option__text"><span class="option__label" data-i18n="optLabels">Labels</span><span class="option__hint" data-i18n="optLabelsHint"></span></span><input class="switch" type="checkbox" data-option="labels" /></label>
+            <label class="option"><span class="option__text"><span class="option__label" data-i18n="optColors">Colors</span><span class="option__hint" data-i18n="optColorsHint"></span></span><input class="switch" type="checkbox" data-option="colors" /></label>
+            <label class="option"><span class="option__text"><span class="option__label" data-i18n="optPinned">Pinned notes</span><span class="option__hint" data-i18n="optPinnedHint"></span></span><input class="switch" type="checkbox" data-option="pinned" /></label>
+            <label class="option"><span class="option__text"><span class="option__label" data-i18n="optImages">Images</span><span class="option__hint" data-i18n="optImagesHint"></span></span><input class="switch" type="checkbox" data-option="images" /></label>
+            <label class="option"><span class="option__text"><span class="option__label" data-i18n="optFormatting">Text formatting</span><span class="option__hint" data-i18n="optFormattingHint"></span></span><input class="switch" type="checkbox" data-option="formatting" /></label>
+            <label class="option"><span class="option__text"><span class="option__label" data-i18n="optArchived">Archived notes</span><span class="option__hint" data-i18n="optArchivedHint"></span></span><input class="switch" type="checkbox" data-option="includeArchived" /></label>
+            <label class="option"><span class="option__text"><span class="option__label" data-i18n="optTrashed">Notes in trash</span><span class="option__hint" data-i18n="optTrashedHint"></span></span><input class="switch" type="checkbox" data-option="includeTrashed" /></label>
+            <label class="option"><span class="option__text"><span class="option__label" data-i18n="optSkipImported">Skip already imported</span><span class="option__hint" data-i18n="optSkipImportedHint"></span></span><input class="switch" type="checkbox" data-option="skipImported" /></label>
+            <label class="option"><span class="option__text"><span class="option__label" data-i18n="optDateFooter">Add original date</span><span class="option__hint" data-i18n="optDateFooterHint"></span></span><input class="switch" type="checkbox" data-option="dateFooter" /></label>
+          </div>
+
+          <div class="field">
+            <div class="field__label" id="speed-label" data-i18n="speedLabel">Speed</div>
+            <div class="segmented" role="radiogroup" aria-labelledby="speed-label" id="speed">
+              <button class="segmented__item" type="button" role="radio" data-speed="careful" data-i18n="speedCareful">Careful</button>
+              <button class="segmented__item" type="button" role="radio" data-speed="normal" data-i18n="speedNormal">Normal</button>
+              <button class="segmented__item" type="button" role="radio" data-speed="fast" data-i18n="speedFast">Fast</button>
+            </div>
+            <p class="field__hint" data-i18n="speedHint"></p>
+          </div>
+
+          <div class="field" id="filter-field" hidden>
+            <div class="field__label" id="filter-label" data-i18n="filterLabel">Only notes with these labels</div>
+            <div class="chips" id="label-chips" role="group" aria-labelledby="filter-label"></div>
+            <p class="field__hint" data-i18n="filterHint"></p>
+          </div>
+        </div>
+      </details>
+
+      <!-- Progress and result -->
+      <section class="card card--run" id="run-card" hidden aria-labelledby="run-title">
+        <div class="run__header">
+          <span class="run__badge" id="run-badge" aria-hidden="true">
+            <svg class="icon run__glyph run__glyph--done"><use href="#i-check" /></svg>
+            <svg class="icon run__glyph run__glyph--attention"><use href="#i-warning" /></svg>
+            <span class="spinner run__glyph run__glyph--busy"></span>
+            <svg class="icon run__glyph run__glyph--paused"><use href="#i-pause" /></svg>
+          </span>
+          <h2 class="card__title" id="run-title" aria-live="polite"></h2>
+        </div>
+        <div class="progress" id="run-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-labelledby="run-headline"><div class="progress__bar"></div></div>
+        <p class="run__headline" id="run-headline"></p>
+        <p class="run__current" id="run-current" dir="auto"></p>
+        <dl class="stats">
+          <div class="stat"><dt data-i18n="statImported">Imported</dt><dd id="stat-imported">0</dd></div>
+          <div class="stat"><dt data-i18n="statWarnings">With notes</dt><dd id="stat-warnings">0</dd></div>
+          <div class="stat"><dt data-i18n="statFailed">Failed</dt><dd id="stat-failed">0</dd></div>
+          <div class="stat"><dt id="stat-time-label"></dt><dd id="stat-time">–</dd></div>
+        </dl>
+        <div class="notice" id="run-notice" hidden>
+          <svg class="icon notice__icon" aria-hidden="true"><use href="#i-info" /></svg>
+          <div class="notice__body" id="run-notice-text"></div>
+        </div>
+        <div class="card__actions" id="run-actions">
+          <button class="btn btn--tonal" id="run-pause" type="button"><svg class="icon" aria-hidden="true"><use href="#i-pause" /></svg><span data-i18n="pause">Pause</span></button>
+          <button class="btn btn--filled" id="run-resume" type="button"><svg class="icon" aria-hidden="true"><use href="#i-play" /></svg><span data-i18n="resume">Resume</span></button>
+          <button class="btn btn--text" id="run-stop" type="button"><svg class="icon" aria-hidden="true"><use href="#i-stop" /></svg><span data-i18n="stop">Stop</span></button>
+          <button class="btn btn--filled" id="run-done" type="button"><svg class="icon" aria-hidden="true"><use href="#i-done" /></svg><span data-i18n="done">Done</span></button>
+          <button class="btn btn--tonal" id="run-retry" type="button"><svg class="icon" aria-hidden="true"><use href="#i-refresh" /></svg><span id="run-retry-text"></span></button>
+          <button class="btn btn--text" id="run-report" type="button"><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg><span data-i18n="downloadReport">Download report</span></button>
+          <button class="btn btn--text" id="run-diagnostics" type="button"><svg class="icon" aria-hidden="true"><use href="#i-copy" /></svg><span data-i18n="copyDiagnostics">Copy diagnostics</span></button>
+        </div>
+        <details class="expander expander--inline" id="run-details" hidden>
+          <summary class="expander__summary">
+            <span class="expander__label" id="run-details-title"></span>
+            <svg class="icon expander__chevron" aria-hidden="true"><use href="#i-expand" /></svg>
+          </summary>
+          <ul class="issue-list issue-list--detailed" id="run-issues"></ul>
+        </details>
+      </section>
+
+      <p class="privacy">
+        <svg class="icon privacy__icon" aria-hidden="true"><use href="#i-lock" /></svg>
+        <span data-i18n="privacy">Everything happens in your browser. Your notes go straight into your own Google Keep and nowhere else.</span>
+      </p>
+    </main>
+
+    <footer class="action-bar" id="action-bar">
+      <p class="action-bar__summary" id="plan-summary" aria-live="polite"></p>
+      <div class="action-bar__buttons">
+        <button class="btn btn--outlined" id="test-one" type="button" disabled data-i18n="testOne">Test with 1 note</button>
+        <button class="btn btn--filled" id="start" type="button" disabled>
+          <svg class="icon" aria-hidden="true"><use href="#i-play" /></svg><span id="start-text"></span>
+        </button>
+      </div>
+    </footer>
+
+    <div class="snackbar" id="snackbar" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

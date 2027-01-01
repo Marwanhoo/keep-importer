@@ -1,0 +1,482 @@
+{
+  "extName": {
+    "message": "Keep Importer"
+  },
+  "extShortName": {
+    "message": "Keep Importer"
+  },
+  "extDescription": {
+    "message": "استورد ملاحظاتك إلى Google Keep من Takeout أو نص أو HTML أو Markdown أو CSV أو JSON أو صور — مع التصنيفات والألوان والقوائم."
+  },
+  "actionTitle": {
+    "message": "فتح Keep Importer"
+  },
+  "destinationTitle": {
+    "message": "الوجهة"
+  },
+  "keepSearching": {
+    "message": "جارٍ البحث عن Google Keep…"
+  },
+  "keepMissingTitle": {
+    "message": "Google Keep غير مفتوح"
+  },
+  "keepMissingText": {
+    "message": "افتح Google Keep وسجّل الدخول بالحساب الذي سيستقبل الملاحظات."
+  },
+  "keepOpen": {
+    "message": "فتح Google Keep"
+  },
+  "keepConnecting": {
+    "message": "جارٍ الاتصال بـ Google Keep…"
+  },
+  "keepReadyTitle": {
+    "message": "متصل بـ Google Keep"
+  },
+  "keepReadyAccount": {
+    "message": "ستُضاف الملاحظات إلى $1"
+  },
+  "keepReadyNoAccount": {
+    "message": "ستُضاف الملاحظات إلى الحساب المفتوح في Keep."
+  },
+  "keepNotReadyTitle": {
+    "message": "Google Keep غير جاهز"
+  },
+  "keepNotReadyText": {
+    "message": "الصفحة ما زالت تُحمَّل، أو أن هذا الإصدار من Keep غير معروف بعد."
+  },
+  "keepRetry": {
+    "message": "إعادة الفحص"
+  },
+  "copyDiagnostics": {
+    "message": "نسخ بيانات التشخيص"
+  },
+  "copied": {
+    "message": "تم النسخ"
+  },
+  "sourceTitle": {
+    "message": "ملاحظاتك"
+  },
+  "dropHeadline": {
+    "message": "اسحب ملف التصدير هنا"
+  },
+  "dropSupporting": {
+    "message": "ملف zip من Takeout، أو مجلد، أو أي ملاحظات وصور"
+  },
+  "pickFiles": {
+    "message": "اختيار ملفات"
+  },
+  "pickFolder": {
+    "message": "اختيار مجلد"
+  },
+  "formatsHint": {
+    "message": "Takeout · نص · HTML · Markdown · CSV · JSON · صور"
+  },
+  "readingArchive": {
+    "message": "جارٍ فتح $1…"
+  },
+  "readingFiles": {
+    "message": "جارٍ قراءة الملاحظات… $1 من $2"
+  },
+  "readingStart": {
+    "message": "جارٍ القراءة…"
+  },
+  "notesFound": {
+    "message": "الملاحظات الموجودة"
+  },
+  "factLabelled": {
+    "message": "بتصنيفات: $1"
+  },
+  "factLabels": {
+    "message": "التصنيفات: $1"
+  },
+  "factImages": {
+    "message": "بصور: $1"
+  },
+  "factLists": {
+    "message": "قوائم مهام: $1"
+  },
+  "factFormatted": {
+    "message": "منسّقة: $1"
+  },
+  "factPinned": {
+    "message": "مثبّتة: $1"
+  },
+  "factArchived": {
+    "message": "مؤرشفة: $1"
+  },
+  "factTrashed": {
+    "message": "في المهملات: $1"
+  },
+  "factPictures": {
+    "message": "صور مستقلة: $1"
+  },
+  "sourceChange": {
+    "message": "اختيار شيء آخر"
+  },
+  "sourceSkipped": {
+    "message": "ملفات لم تُستورد: $1"
+  },
+  "show": {
+    "message": "عرض"
+  },
+  "hide": {
+    "message": "إخفاء"
+  },
+  "sourceNoNotes": {
+    "message": "لم يُعثر على ملاحظات فيما اخترته."
+  },
+  "sourceNoNotesHint": {
+    "message": "لملاحظات Google Keep: صدّرها من Google Takeout ثم اختر ملف zip أو مجلد «Keep» الموجود بداخله."
+  },
+  "sourceFailed": {
+    "message": "حدث خطأ أثناء قراءة الملفات."
+  },
+  "moreItems": {
+    "message": "…و$1 أخرى"
+  },
+  "reason_tgz": {
+    "message": "أرشيفات tgz غير مدعومة — صدّر بصيغة zip أو فك الضغط واختر المجلد"
+  },
+  "reason_not_zip": {
+    "message": "ليس أرشيف ZIP صالحاً"
+  },
+  "reason_truncated": {
+    "message": "الأرشيف غير مكتمل — ربما انقطع التنزيل"
+  },
+  "reason_encrypted": {
+    "message": "محمي بكلمة مرور"
+  },
+  "reason_multi_disk": {
+    "message": "أرشيفات ZIP المقسّمة غير مدعومة"
+  },
+  "reason_corrupt": {
+    "message": "الأرشيف تالف"
+  },
+  "reason_unsupported_method": {
+    "message": "يستخدم طريقة ضغط غير مدعومة"
+  },
+  "reason_unreadable": {
+    "message": "تعذّرت قراءته"
+  },
+  "reason_invalid_json": {
+    "message": "ملف JSON غير صالح"
+  },
+  "reason_no_notes": {
+    "message": "لا يحتوي على ملاحظات"
+  },
+  "reason_too_large": {
+    "message": "حجمه كبير جداً"
+  },
+  "reason_empty": {
+    "message": "ملف فارغ"
+  },
+  "reason_image_type": {
+    "message": "Google Keep يقبل صور PNG و JPG و GIF و WebP فقط"
+  },
+  "reason_enex": {
+    "message": "ملفات enex من Evernote غير مدعومة بعد"
+  },
+  "reason_unsupported": {
+    "message": "ملف لا يمكن تحويله إلى ملاحظة"
+  },
+  "reason_csv_no_columns": {
+    "message": "لا يوجد عمود باسم title أو text"
+  },
+  "reason_csv_empty": {
+    "message": "لا يحتوي على صفوف"
+  },
+  "optionsTitle": {
+    "message": "الخيارات"
+  },
+  "optLabels": {
+    "message": "التصنيفات"
+  },
+  "optLabelsHint": {
+    "message": "إنشاء التصنيفات الناقصة وإضافتها للملاحظات"
+  },
+  "optColors": {
+    "message": "الألوان"
+  },
+  "optColorsHint": {
+    "message": "الحفاظ على لون خلفية كل ملاحظة"
+  },
+  "optPinned": {
+    "message": "الملاحظات المثبّتة"
+  },
+  "optPinnedHint": {
+    "message": "إبقاء الملاحظات المثبّتة مثبّتة"
+  },
+  "optImages": {
+    "message": "الصور"
+  },
+  "optImagesHint": {
+    "message": "إرفاق صور كل ملاحظة"
+  },
+  "optFormatting": {
+    "message": "تنسيق النص"
+  },
+  "optFormattingHint": {
+    "message": "الحفاظ على الغامق والمائل والتسطير والعناوين"
+  },
+  "optArchived": {
+    "message": "الملاحظات المؤرشفة"
+  },
+  "optArchivedHint": {
+    "message": "استيرادها وإبقاؤها في الأرشيف"
+  },
+  "optTrashed": {
+    "message": "ملاحظات المهملات"
+  },
+  "optTrashedHint": {
+    "message": "استيراد الملاحظات التي كانت في المهملات أيضاً"
+  },
+  "optSkipImported": {
+    "message": "تخطي ما تم استيراده"
+  },
+  "optSkipImportedHint": {
+    "message": "عدم تكرار الملاحظات التي استُوردت لهذا الحساب من قبل"
+  },
+  "optDateFooter": {
+    "message": "إضافة التاريخ الأصلي"
+  },
+  "optDateFooterHint": {
+    "message": "إنهاء كل ملاحظة بتاريخ إنشائها — Keep لا يسمح بتغيير تاريخ الملاحظة"
+  },
+  "dateFooterText": {
+    "message": "تاريخ الإنشاء: $1"
+  },
+  "speedLabel": {
+    "message": "السرعة"
+  },
+  "speedCareful": {
+    "message": "متأنية"
+  },
+  "speedNormal": {
+    "message": "عادية"
+  },
+  "speedFast": {
+    "message": "سريعة"
+  },
+  "speedHint": {
+    "message": "الإيقاع الأهدأ أخف على Google Keep. «عادية» تناسب أغلب الحالات."
+  },
+  "filterLabel": {
+    "message": "الملاحظات التي تحمل هذه التصنيفات فقط"
+  },
+  "filterHint": {
+    "message": "عدم اختيار أي تصنيف يعني كل الملاحظات."
+  },
+  "filterNone": {
+    "message": "بدون تصنيف"
+  },
+  "planReady": {
+    "message": "للاستيراد: $1 · حوالي $2"
+  },
+  "planImported": {
+    "message": "تم استيرادها من قبل: $1"
+  },
+  "planExcluded": {
+    "message": "مستبعدة: $1"
+  },
+  "planNothing": {
+    "message": "لا يوجد ما يُستورد بهذه الخيارات."
+  },
+  "planAllImported": {
+    "message": "كل ما هنا تم استيراده من قبل."
+  },
+  "planNeedKeep": {
+    "message": "افتح Google Keep للمتابعة."
+  },
+  "planNeedNotes": {
+    "message": "اختر ملاحظاتك للبدء."
+  },
+  "testOne": {
+    "message": "تجربة بملاحظة واحدة"
+  },
+  "importButton": {
+    "message": "استيراد ($1)"
+  },
+  "importIdle": {
+    "message": "استيراد"
+  },
+  "durSeconds": {
+    "message": "$1 ث"
+  },
+  "durMinutes": {
+    "message": "$1 د"
+  },
+  "durHours": {
+    "message": "$1 س $2 د"
+  },
+  "runTitleRunning": {
+    "message": "جارٍ الاستيراد…"
+  },
+  "runTitleTesting": {
+    "message": "جارٍ التجربة بملاحظة واحدة…"
+  },
+  "runTitlePaused": {
+    "message": "متوقف مؤقتاً"
+  },
+  "runTitleStopping": {
+    "message": "جارٍ إنهاء الملاحظة الحالية…"
+  },
+  "runTitleHalted": {
+    "message": "يحتاج إلى انتباهك"
+  },
+  "runTitleDone": {
+    "message": "اكتمل الاستيراد"
+  },
+  "runTitleStopped": {
+    "message": "تم إيقاف الاستيراد"
+  },
+  "runProgress": {
+    "message": "ملاحظة $1 من $2"
+  },
+  "runSyncing": {
+    "message": "في انتظار انتهاء Google Keep من الحفظ…"
+  },
+  "runKeepOpen": {
+    "message": "اترك هذه اللوحة وتبويب Google Keep مفتوحين. يمكنك استخدام تبويبات أخرى في هذه الأثناء."
+  },
+  "runBackground": {
+    "message": "تبويب Google Keep في الخلفية، لذلك الاستيراد أبطأ. للسرعة الكاملة اترك تبويب Google Keep ظاهراً."
+  },
+  "statImported": {
+    "message": "تم استيرادها"
+  },
+  "statWarnings": {
+    "message": "بملاحظات"
+  },
+  "statFailed": {
+    "message": "فشلت"
+  },
+  "statRemaining": {
+    "message": "الوقت المتبقي"
+  },
+  "statElapsed": {
+    "message": "الوقت المستغرق"
+  },
+  "pause": {
+    "message": "إيقاف مؤقت"
+  },
+  "resume": {
+    "message": "استكمال"
+  },
+  "stop": {
+    "message": "إيقاف"
+  },
+  "done": {
+    "message": "تم"
+  },
+  "retryFailed": {
+    "message": "إعادة محاولة الفاشلة ($1)"
+  },
+  "downloadReport": {
+    "message": "تنزيل التقرير"
+  },
+  "haltTooManyFailures": {
+    "message": "تعذّر استيراد عدة ملاحظات متتالية. ربما تغيّر Google Keep أو أنه لا يستجيب. يمكنك الاستكمال للمحاولة مرة أخرى، أو نسخ بيانات التشخيص والإبلاغ عن المشكلة."
+  },
+  "haltOffline": {
+    "message": "أنت غير متصل بالإنترنت. أعد الاتصال ثم استكمل."
+  },
+  "haltKeepClosed": {
+    "message": "تم إغلاق تبويب Google Keep أو الخروج منه. افتح Google Keep مرة أخرى ثم استكمل."
+  },
+  "unsavedWarning": {
+    "message": "Google Keep لم يؤكد حفظ آخر $1 ملاحظات بعد. اترك تبويبه مفتوحاً حتى تُظهر أيقونة السحابة أعلى Keep أن كل شيء محفوظ."
+  },
+  "doneAllGood": {
+    "message": "كل الملاحظات أصبحت في Google Keep."
+  },
+  "doneTest": {
+    "message": "ملاحظة التجربة أصبحت في Google Keep. ألقِ نظرة عليها ثم استورد الباقي."
+  },
+  "doneWithFailures": {
+    "message": "بعض الملاحظات لم تُستورد. راجع التفاصيل بالأسفل."
+  },
+  "doneStopped": {
+    "message": "تم الإيقاف قبل النهاية. ما تم استيراده باقٍ في Google Keep، والاستيراد القادم سيتخطاه."
+  },
+  "detailsTitle": {
+    "message": "التفاصيل ($1)"
+  },
+  "statusFailed": {
+    "message": "لم تُستورد"
+  },
+  "statusSkipped": {
+    "message": "تم تخطيها"
+  },
+  "issue_attachment_unsupported": {
+    "message": "نوع مرفق لا يقبله Keep: $1"
+  },
+  "issue_attachment_too_large": {
+    "message": "صورة أكبر من 10 ميجابايت: $1"
+  },
+  "issue_attachment_missing": {
+    "message": "مرفق غير موجود في ملف التصدير: $1"
+  },
+  "issue_attachment_unreadable": {
+    "message": "تعذّرت قراءة المرفق: $1"
+  },
+  "issue_title_truncated": {
+    "message": "تم تقصير العنوان لحد Keep الأقصى"
+  },
+  "issue_note_split": {
+    "message": "أطول من ملاحظة واحدة — قُسّمت إلى $1 أجزاء"
+  },
+  "issue_formatting_dropped": {
+    "message": "استُوردت بدون تنسيق النص"
+  },
+  "issue_images_dropped": {
+    "message": "استُوردت بدون صورها"
+  },
+  "issue_labels_partial": {
+    "message": "تصنيفات لم تُضف: $1"
+  },
+  "issue_labels_unavailable": {
+    "message": "تعذّرت إضافة التصنيفات"
+  },
+  "issue_color_unavailable": {
+    "message": "تعذّر تطبيق اللون"
+  },
+  "issue_pin_unavailable": {
+    "message": "تعذّر التثبيت"
+  },
+  "issue_archive_unavailable": {
+    "message": "حُفظت لكن تعذّرت أرشفتها"
+  },
+  "issue_partial_note_left": {
+    "message": "ربما بقيت نسخة غير مكتملة في Keep"
+  },
+  "issue_text_mismatch": {
+    "message": "Google Keep لم يحتفظ بالنص كاملاً"
+  },
+  "issue_list_mismatch": {
+    "message": "قائمة المهام لم تصل كاملة"
+  },
+  "issue_list_check_failed": {
+    "message": "تعذّر تعليم بعض العناصر"
+  },
+  "issue_title_mismatch": {
+    "message": "Google Keep لم يحتفظ بالعنوان كاملاً"
+  },
+  "issue_paste_ignored": {
+    "message": "Google Keep لم يقبل النص"
+  },
+  "issue_image_rejected": {
+    "message": "Google Keep لم يقبل إحدى الصور"
+  },
+  "issue_image_upload_timeout": {
+    "message": "إحدى الصور استغرق رفعها وقتاً طويلاً"
+  },
+  "issue_empty_note": {
+    "message": "ملاحظة فارغة"
+  },
+  "issue_page": {
+    "message": "صفحة Google Keep لم تستجب كما هو متوقع ($1)"
+  },
+  "privacy": {
+    "message": "كل شيء يتم داخل متصفحك. ملاحظاتك تذهب مباشرة إلى حسابك في Google Keep ولا تُرسل لأي مكان آخر."
+  }
+}

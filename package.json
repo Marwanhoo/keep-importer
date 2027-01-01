@@ -1,0 +1,23 @@
+{
+  "name": "keep-importer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser extension that imports notes into Google Keep.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "package": "node scripts/package.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Marwanhoo/keep-importer.git"
+  },
+  "homepage": "https://github.com/Marwanhoo/keep-importer#readme",
+  "bugs": {
+    "url": "https://github.com/Marwanhoo/keep-importer/issues"
+  }
+}

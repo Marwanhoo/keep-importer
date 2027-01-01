@@ -1,0 +1,488 @@
+{
+  "extName": {
+    "message": "Keep Importer",
+    "description": "Name of the extension."
+  },
+  "extShortName": {
+    "message": "Keep Importer"
+  },
+  "extDescription": {
+    "message": "Import notes into Google Keep from Takeout, text, HTML, Markdown, CSV, JSON or pictures — with labels, colors and checklists.",
+    "description": "Store description, 132 characters at most."
+  },
+  "actionTitle": {
+    "message": "Open Keep Importer"
+  },
+  "destinationTitle": {
+    "message": "Destination"
+  },
+  "keepSearching": {
+    "message": "Looking for Google Keep…"
+  },
+  "keepMissingTitle": {
+    "message": "Google Keep isn’t open"
+  },
+  "keepMissingText": {
+    "message": "Open Google Keep and sign in to the account that should receive the notes."
+  },
+  "keepOpen": {
+    "message": "Open Google Keep"
+  },
+  "keepConnecting": {
+    "message": "Connecting to Google Keep…"
+  },
+  "keepReadyTitle": {
+    "message": "Connected to Google Keep"
+  },
+  "keepReadyAccount": {
+    "message": "Notes will be added to $1",
+    "description": "$1 is an e-mail address."
+  },
+  "keepReadyNoAccount": {
+    "message": "Notes will be added to the account that is open in Keep."
+  },
+  "keepNotReadyTitle": {
+    "message": "Google Keep isn’t ready"
+  },
+  "keepNotReadyText": {
+    "message": "The page is still loading, or this version of Keep isn’t recognised yet."
+  },
+  "keepRetry": {
+    "message": "Check again"
+  },
+  "copyDiagnostics": {
+    "message": "Copy diagnostics"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "sourceTitle": {
+    "message": "Your notes"
+  },
+  "dropHeadline": {
+    "message": "Drop your export here"
+  },
+  "dropSupporting": {
+    "message": "A Takeout .zip, a folder, or any notes and pictures"
+  },
+  "pickFiles": {
+    "message": "Choose files"
+  },
+  "pickFolder": {
+    "message": "Choose folder"
+  },
+  "formatsHint": {
+    "message": "Takeout · Text · HTML · Markdown · CSV · JSON · Pictures"
+  },
+  "readingArchive": {
+    "message": "Opening $1…",
+    "description": "$1 is a file name."
+  },
+  "readingFiles": {
+    "message": "Reading notes… $1 of $2"
+  },
+  "readingStart": {
+    "message": "Reading…"
+  },
+  "notesFound": {
+    "message": "Notes found"
+  },
+  "factLabelled": {
+    "message": "With labels: $1"
+  },
+  "factLabels": {
+    "message": "Labels: $1"
+  },
+  "factImages": {
+    "message": "With images: $1"
+  },
+  "factLists": {
+    "message": "Checklists: $1"
+  },
+  "factFormatted": {
+    "message": "Formatted: $1"
+  },
+  "factPinned": {
+    "message": "Pinned: $1"
+  },
+  "factArchived": {
+    "message": "Archived: $1"
+  },
+  "factTrashed": {
+    "message": "In trash: $1"
+  },
+  "factPictures": {
+    "message": "Pictures: $1"
+  },
+  "sourceChange": {
+    "message": "Choose something else"
+  },
+  "sourceSkipped": {
+    "message": "Files not imported: $1"
+  },
+  "show": {
+    "message": "Show"
+  },
+  "hide": {
+    "message": "Hide"
+  },
+  "sourceNoNotes": {
+    "message": "No notes were found in what you chose."
+  },
+  "sourceNoNotesHint": {
+    "message": "For Google Keep, export with Google Takeout and choose the .zip file, or the “Keep” folder inside it."
+  },
+  "sourceFailed": {
+    "message": "Something went wrong while reading the files."
+  },
+  "moreItems": {
+    "message": "…and $1 more"
+  },
+  "reason_tgz": {
+    "message": ".tgz archives aren’t supported — export as .zip, or extract it and choose the folder"
+  },
+  "reason_not_zip": {
+    "message": "Not a valid ZIP archive"
+  },
+  "reason_truncated": {
+    "message": "The archive is incomplete — the download may have been interrupted"
+  },
+  "reason_encrypted": {
+    "message": "Password-protected"
+  },
+  "reason_multi_disk": {
+    "message": "Split ZIP archives aren’t supported"
+  },
+  "reason_corrupt": {
+    "message": "The archive is damaged"
+  },
+  "reason_unsupported_method": {
+    "message": "Uses an unsupported compression method"
+  },
+  "reason_unreadable": {
+    "message": "Could not be read"
+  },
+  "reason_invalid_json": {
+    "message": "Not valid JSON"
+  },
+  "reason_no_notes": {
+    "message": "No notes inside"
+  },
+  "reason_too_large": {
+    "message": "Too large"
+  },
+  "reason_empty": {
+    "message": "Empty file"
+  },
+  "reason_image_type": {
+    "message": "Google Keep accepts PNG, JPG, GIF and WebP pictures only"
+  },
+  "reason_enex": {
+    "message": "Evernote .enex files aren’t supported yet"
+  },
+  "reason_unsupported": {
+    "message": "Not something that can become a note"
+  },
+  "reason_csv_no_columns": {
+    "message": "No “title” or “text” column"
+  },
+  "reason_csv_empty": {
+    "message": "No rows"
+  },
+  "optionsTitle": {
+    "message": "Options"
+  },
+  "optLabels": {
+    "message": "Labels"
+  },
+  "optLabelsHint": {
+    "message": "Create missing labels and add them to the notes"
+  },
+  "optColors": {
+    "message": "Colors"
+  },
+  "optColorsHint": {
+    "message": "Keep each note’s background color"
+  },
+  "optPinned": {
+    "message": "Pinned notes"
+  },
+  "optPinnedHint": {
+    "message": "Keep pinned notes pinned"
+  },
+  "optImages": {
+    "message": "Images"
+  },
+  "optImagesHint": {
+    "message": "Attach the images of each note"
+  },
+  "optFormatting": {
+    "message": "Text formatting"
+  },
+  "optFormattingHint": {
+    "message": "Keep bold, italic, underline and headings"
+  },
+  "optArchived": {
+    "message": "Archived notes"
+  },
+  "optArchivedHint": {
+    "message": "Import them and keep them archived"
+  },
+  "optTrashed": {
+    "message": "Notes in trash"
+  },
+  "optTrashedHint": {
+    "message": "Also import notes that were in the trash"
+  },
+  "optSkipImported": {
+    "message": "Skip already imported"
+  },
+  "optSkipImportedHint": {
+    "message": "Leave out notes that were imported into this account before"
+  },
+  "optDateFooter": {
+    "message": "Add original date"
+  },
+  "optDateFooterHint": {
+    "message": "End each note with the date it was created — Keep can’t backdate notes"
+  },
+  "dateFooterText": {
+    "message": "Created: $1",
+    "description": "$1 is a formatted date."
+  },
+  "speedLabel": {
+    "message": "Speed"
+  },
+  "speedCareful": {
+    "message": "Careful"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Fast"
+  },
+  "speedHint": {
+    "message": "A slower pace is gentler on Google Keep. “Normal” suits most imports."
+  },
+  "filterLabel": {
+    "message": "Only notes with these labels"
+  },
+  "filterHint": {
+    "message": "Nothing selected means every note."
+  },
+  "filterNone": {
+    "message": "No label"
+  },
+  "planReady": {
+    "message": "To import: $1 · about $2",
+    "description": "$1 number of notes, $2 a duration."
+  },
+  "planImported": {
+    "message": "Already imported: $1"
+  },
+  "planExcluded": {
+    "message": "Left out: $1"
+  },
+  "planNothing": {
+    "message": "Nothing to import with these options."
+  },
+  "planAllImported": {
+    "message": "Everything here has already been imported."
+  },
+  "planNeedKeep": {
+    "message": "Open Google Keep to continue."
+  },
+  "planNeedNotes": {
+    "message": "Choose your notes to begin."
+  },
+  "testOne": {
+    "message": "Test with 1 note"
+  },
+  "importButton": {
+    "message": "Import ($1)"
+  },
+  "importIdle": {
+    "message": "Import"
+  },
+  "durSeconds": {
+    "message": "$1 sec"
+  },
+  "durMinutes": {
+    "message": "$1 min"
+  },
+  "durHours": {
+    "message": "$1 h $2 min"
+  },
+  "runTitleRunning": {
+    "message": "Importing…"
+  },
+  "runTitleTesting": {
+    "message": "Testing with one note…"
+  },
+  "runTitlePaused": {
+    "message": "Paused"
+  },
+  "runTitleStopping": {
+    "message": "Finishing the current note…"
+  },
+  "runTitleHalted": {
+    "message": "Needs your attention"
+  },
+  "runTitleDone": {
+    "message": "Import complete"
+  },
+  "runTitleStopped": {
+    "message": "Import stopped"
+  },
+  "runProgress": {
+    "message": "Note $1 of $2"
+  },
+  "runSyncing": {
+    "message": "Waiting for Google Keep to finish saving…"
+  },
+  "runKeepOpen": {
+    "message": "Keep this panel and the Google Keep tab open. You can use other tabs in the meantime."
+  },
+  "runBackground": {
+    "message": "Google Keep is in the background, so the import runs slower. For full speed, keep the Google Keep tab visible."
+  },
+  "statImported": {
+    "message": "Imported"
+  },
+  "statWarnings": {
+    "message": "With notes"
+  },
+  "statFailed": {
+    "message": "Failed"
+  },
+  "statRemaining": {
+    "message": "Time left"
+  },
+  "statElapsed": {
+    "message": "Time taken"
+  },
+  "pause": {
+    "message": "Pause"
+  },
+  "resume": {
+    "message": "Resume"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "done": {
+    "message": "Done"
+  },
+  "retryFailed": {
+    "message": "Retry failed ($1)"
+  },
+  "downloadReport": {
+    "message": "Download report"
+  },
+  "haltTooManyFailures": {
+    "message": "Several notes in a row could not be imported. Google Keep may have changed, or it isn’t responding. You can resume to try again, or copy the diagnostics and report the problem."
+  },
+  "haltOffline": {
+    "message": "You’re offline. Reconnect to the internet, then resume."
+  },
+  "haltKeepClosed": {
+    "message": "The Google Keep tab was closed or left Keep. Open Google Keep again, then resume."
+  },
+  "unsavedWarning": {
+    "message": "Google Keep has not confirmed saving the last $1 notes yet. Keep its tab open until the cloud icon at the top of Keep shows that everything is saved."
+  },
+  "doneAllGood": {
+    "message": "Everything is in Google Keep."
+  },
+  "doneTest": {
+    "message": "The test note is in Google Keep. Have a look, then import the rest."
+  },
+  "doneWithFailures": {
+    "message": "Some notes could not be imported. See the details below."
+  },
+  "doneStopped": {
+    "message": "Stopped before the end. Notes already imported stay in Google Keep, and the next import skips them."
+  },
+  "detailsTitle": {
+    "message": "Details ($1)"
+  },
+  "statusFailed": {
+    "message": "Not imported"
+  },
+  "statusSkipped": {
+    "message": "Skipped"
+  },
+  "issue_attachment_unsupported": {
+    "message": "Attachment type Keep doesn’t accept: $1"
+  },
+  "issue_attachment_too_large": {
+    "message": "Image larger than 10 MB: $1"
+  },
+  "issue_attachment_missing": {
+    "message": "Attachment missing from the export: $1"
+  },
+  "issue_attachment_unreadable": {
+    "message": "Attachment could not be read: $1"
+  },
+  "issue_title_truncated": {
+    "message": "Title shortened to Keep’s limit"
+  },
+  "issue_note_split": {
+    "message": "Too long for one note — split into $1 parts"
+  },
+  "issue_formatting_dropped": {
+    "message": "Imported without text formatting"
+  },
+  "issue_images_dropped": {
+    "message": "Imported without its images"
+  },
+  "issue_labels_partial": {
+    "message": "Labels not applied: $1"
+  },
+  "issue_labels_unavailable": {
+    "message": "Labels could not be applied"
+  },
+  "issue_color_unavailable": {
+    "message": "Color could not be applied"
+  },
+  "issue_pin_unavailable": {
+    "message": "Could not be pinned"
+  },
+  "issue_archive_unavailable": {
+    "message": "Saved, but could not be archived"
+  },
+  "issue_partial_note_left": {
+    "message": "An unfinished copy may have been left in Keep"
+  },
+  "issue_text_mismatch": {
+    "message": "Google Keep did not keep the text intact"
+  },
+  "issue_list_mismatch": {
+    "message": "The checklist did not arrive intact"
+  },
+  "issue_list_check_failed": {
+    "message": "Some items could not be ticked"
+  },
+  "issue_title_mismatch": {
+    "message": "Google Keep did not keep the title intact"
+  },
+  "issue_paste_ignored": {
+    "message": "Google Keep did not accept the text"
+  },
+  "issue_image_rejected": {
+    "message": "Google Keep did not accept an image"
+  },
+  "issue_image_upload_timeout": {
+    "message": "An image took too long to upload"
+  },
+  "issue_empty_note": {
+    "message": "Empty note"
+  },
+  "issue_page": {
+    "message": "Google Keep’s page did not respond as expected ($1)"
+  },
+  "privacy": {
+    "message": "Everything happens in your browser. Your notes go straight into your own Google Keep and nowhere else."
+  }
+}

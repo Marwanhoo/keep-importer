@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- A note with a folded corner, and an arrow dropping into it. -->
+  <path fill="#0B57D0" d="M32 8h50l38 38v54c0 11-9 20-20 20H32c-11 0-20-9-20-20V28C12 17 21 8 32 8z"/>
+  <path fill="#FBBC04" d="M82 8l38 38H96c-7.700 0-14-6.300-14-14V8z"/>
+  <g fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 40v34"/>
+    <path d="M42 60l18 18 18-18"/>
+    <path d="M38 98h44"/>
+  </g>
+</svg>
