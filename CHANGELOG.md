@@ -4,6 +4,14 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Each speed now comes with a short explanation in the panel: how long it
+  waits between notes, when to choose it, and how long the chosen notes will
+  take at that speed.
+
 ## [0.1.0] - 2027-01-01
 
 First release.

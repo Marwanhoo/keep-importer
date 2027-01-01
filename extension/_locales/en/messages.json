@@ -262,8 +262,21 @@
   "speedFast": {
     "message": "Fast"
   },
+  "speedCarefulNote": {
+    "message": "Waits about 1.6 seconds between notes. The slowest pace and the gentlest on Google Keep — a good choice for a very large import or a slow connection."
+  },
+  "speedNormalNote": {
+    "message": "Waits about 0.7 seconds between notes. The recommended pace, and the one tested the most."
+  },
+  "speedFastNote": {
+    "message": "Waits about a quarter of a second between notes. The quickest pace — best with a fast, stable connection."
+  },
+  "speedEstimate": {
+    "message": "About $1 for these notes.",
+    "description": "$1 is a duration such as \"1 h 5 min\"."
+  },
   "speedHint": {
-    "message": "A slower pace is gentler on Google Keep. “Normal” suits most imports."
+    "message": "Every speed checks each note in the same way. Only the waiting time changes."
   },
   "filterLabel": {
     "message": "Only notes with these labels"

@@ -135,7 +135,7 @@ anything that needs your attention. A report can be downloaded.
 | Notes in trash | off | Also import notes that were in the bin |
 | Skip already imported | on | Leave out notes that were imported into this account before |
 | Add original date | off | End each note with the date it was created |
-| Speed | Normal | A slower pace is gentler on Google Keep |
+| Speed | Normal | The pause between notes: Careful (about 1.6 s), Normal (0.7 s) or Fast (0.25 s). Every speed checks each note in the same way, and the panel shows how long each one will take |
 | Only notes with these labels | all | Import a part of your notes |
 
 ## How it works

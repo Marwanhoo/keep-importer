@@ -12,6 +12,8 @@ import { expandArchives, fromDataTransfer, fromFiles } from '../core/sources.js'
 
 /** Pause between notes, in milliseconds. */
 const SPEEDS = { careful: 1600, normal: 700, fast: 250 };
+/** The explanation shown for each speed. */
+const SPEED_NOTES = { careful: 'speedCarefulNote', normal: 'speedNormalNote', fast: 'speedFastNote' };
 const MAX_LISTED = 60;
 
 /** @param {string} id */
@@ -400,7 +402,16 @@ function renderOptions() {
     const selected = item.dataset.speed === options.speed;
     item.setAttribute('aria-checked', String(selected));
     item.tabIndex = selected ? 0 : -1;
+    item.title = t(SPEED_NOTES[item.dataset.speed || 'normal']);
   }
+  renderSpeedNote();
+}
+
+/** Say what the chosen speed does and, once notes are chosen, how long it will take. */
+function renderSpeedNote() {
+  let note = t(SPEED_NOTES[options.speed]);
+  if (plan && plan.jobs.length > 0) note += ` ${t('speedEstimate', formatDuration(estimateSeconds(plan.jobs, SPEEDS[options.speed])))}`;
+  $('speed-note').textContent = note;
 }
 
 function rebuildPlan() {
@@ -433,6 +444,7 @@ function renderPlan() {
   }
   $('plan-summary').textContent = summary;
   $('plan-summary').style.whiteSpace = 'pre-line';
+  renderSpeedNote();
   $('start-text').textContent = jobs > 0 ? t('importButton', formatNumber(jobs)) : t('importIdle');
   /** @type {HTMLButtonElement} */ ($('start')).disabled = !(jobs > 0 && ready);
   /** @type {HTMLButtonElement} */ ($('test-one')).disabled = !(jobs > 0 && ready);

@@ -36,6 +36,16 @@ test('every message the panel asks for exists', () => {
   assert.deepEqual(missing, []);
 });
 
+test('every speed has its explanation', () => {
+  const app = read('panel/app.js');
+  const speeds = /const SPEEDS = \{([^}]*)\}/.exec(app)[1].split(',').map((entry) => entry.split(':')[0].trim());
+  const notes = Object.fromEntries(Array.from(/const SPEED_NOTES = \{([^}]*)\}/.exec(app)[1].matchAll(/(\w+):\s*'(\w+)'/g), (m) => [m[1], m[2]]));
+  assert.deepEqual(Object.keys(notes).sort(), speeds.sort());
+  for (const key of [...Object.values(notes), 'speedEstimate', 'speedHint']) {
+    for (const locale of locales) assert.ok(messages[locale][key] && messages[locale][key].message, `${locale}:${key}`);
+  }
+});
+
 test('the manifest refers to messages and files that exist', () => {
   const manifest = JSON.parse(read('manifest.json'));
   assert.equal(manifest.manifest_version, 3);

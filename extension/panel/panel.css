@@ -693,6 +693,14 @@ ul {
   font: 500 14px/20px var(--font);
 }
 
+.field__note {
+  margin-block-start: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-small);
+  background: var(--surface-container);
+  color: var(--on-surface);
+}
+
 .field__hint {
   margin-block-start: 8px;
   color: var(--on-surface-variant);
