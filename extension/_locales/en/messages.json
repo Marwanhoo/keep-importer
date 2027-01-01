@@ -482,6 +482,9 @@
   "issue_page": {
     "message": "Google Keep’s page did not respond as expected ($1)"
   },
+  "madeBy": {
+    "message": "Made by"
+  },
   "privacy": {
     "message": "Everything happens in your browser. Your notes go straight into your own Google Keep and nowhere else."
   }

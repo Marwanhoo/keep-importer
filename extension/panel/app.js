@@ -747,6 +747,7 @@ function wire() {
 
 async function init() {
   applyTranslations();
+  $('about-version').textContent = `${t('extShortName')} ${chrome.runtime.getManifest().version}`;
   await loadOptions();
   wire();
   renderOptions();

@@ -32,6 +32,7 @@ and nowhere else.
 - [Questions and problems](#questions-and-problems)
 - [Development](#development)
 - [Privacy](#privacy)
+- [Author](#author)
 - [Licence](#licence)
 
 ## What is imported
@@ -256,9 +257,14 @@ The extension has no server, makes no network requests of its own, and
 contains no analytics. It can access one site only: `keep.google.com`. See
 [PRIVACY.md](PRIVACY.md) for the details.
 
+## Author
+
+Designed and built by [Marwanhoo](https://github.com/Marwanhoo). Questions,
+ideas and bug reports are welcome in the [issues](../../issues).
+
 ## Licence
 
-[MIT](LICENSE)
+[MIT](LICENSE) © Marwanhoo
 
 ---
 

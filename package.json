@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Browser extension that imports notes into Google Keep.",
+  "author": "Marwanhoo (https://github.com/Marwanhoo)",
   "type": "module",
   "license": "MIT",
   "engines": {
